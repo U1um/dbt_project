@@ -1,0 +1,7 @@
+models:
+  - name: int_tripdata_cleaned
+    columns:
+      - name: trip_id
+        data_tests:
+          - unique
+          - not_null
